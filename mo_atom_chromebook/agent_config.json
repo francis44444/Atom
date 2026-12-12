@@ -1,0 +1,35 @@
+{
+  "project": "MO/ATOM Universal Intelligence Engine",
+  "version": "0.1.0",
+  "control_station": "Chromebook",
+  "compute_strategy": "cloud-first, local-CPU-capable",
+  "agent_count": 6,
+  "approval": {
+    "experiments": true,
+    "backend_changes": true,
+    "paid_execution": true,
+    "physical_instrument_control": true
+  },
+  "agents": [
+    {"id": "ZIM", "role": "Quantum hardware and qubit research"},
+    {"id": "GIR", "role": "Infrastructure, cooling, sensors, and instrument inventory"},
+    {"id": "DIB", "role": "Skeptical validation, evidence quality, and reproducibility"},
+    {"id": "MATH", "role": "Mathematics, linear algebra, and numerical methods"},
+    {"id": "CHEM", "role": "Molecular chemistry and quantum simulation"},
+    {"id": "WORLD", "role": "Literature, standards, companies, and regulatory monitoring"}
+  ],
+  "first_assignment": {
+    "subject": "OH radical",
+    "status": "planned",
+    "result_type": "simulation_or_classical_reference_only",
+    "requires_source_tracking": true
+  },
+  "evidence_labels": [
+    "ESTABLISHED_EVIDENCE",
+    "CLASSICAL_COMPUTATION",
+    "SIMULATION",
+    "EXPERIMENTAL_MEASUREMENT",
+    "HYPOTHESIS",
+    "UNRESOLVED"
+  ]
+}
